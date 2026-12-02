@@ -25,7 +25,7 @@ I am Qihao Xu, from Ningbo, Zhejiang. I received my B.S. degree in Computer Scie
 
 - [Multimodal Concept Hypergraph Reasoning for Interpretable Multi‑view Diabetic Retinopathy Diagnosis](https://www.sciencedirect.com/science/article/abs/pii/S1566253526009103), Xiaoling Luo, Shuo Yang, **Qihao Xu (Sole Corresponding Author)**, Zhuoqin Yang, Jiansong Zhang, Xiaoyan Dou, Linlin Shen, **Information Fusion 2026** (中科院1区TOP)
 
-- [Hyperbolic Concept Embedding Model for Interpretable Medical Image Diagnosis](https://openreview.net/forum?id=4F4Ziv1d9G), Qihao Xu, Yadong Liu, **Qihao Xu (Sole Corresponding Author)**, Xiaoling Luo, Chengliang Liu, **NeurIPS 2026** (CCF A)
+- [Hyperbolic Concept Embedding Model for Interpretable Medical Image Diagnosis](https://openreview.net/forum?id=4F4Ziv1d9G), Qihao Xu, Yadong Liu, Yong Xu, Xiaoling Luo, Chengliang Liu, **NeurIPS 2026** (CCF A)
 
 - [ProConMV: Provenance-Enabled Conceptual Framework for Interpretable Multi-View Diabetic Retinopathy Diagnosis](https://openreview.net/forum?id=4F4Ziv1d9G), Xiaoling Luo, Shuo Yang, Yong Xu, Jiansong Zhang, Zhuoqin Yang, Zhihui Lai, Linlin Shen, Chengliang Liu, **ICML 2026** (CCF A)
   
